@@ -28,3 +28,4 @@ security:
 
     access_control: 
      - { path: ^/admin, roles: ROLE_ADMIN }
+     - { path: '^/(forgot-password|reset-password)(/|$)', roles: PUBLIC_ACCESS }
